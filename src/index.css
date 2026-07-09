@@ -1,0 +1,52 @@
+:root {
+  --bg: #050510;
+  --text: #d7dbe6;
+  --text-dim: #8a90a4;
+  --text-h: #ffffff;
+  --glass-bg: rgba(18, 20, 32, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --accent: #6fa9ff;
+  --accent-2: #ff9d3d;
+  --danger: #ff5d5d;
+
+  font: 15px/1.5 'Segoe UI', system-ui, Roboto, sans-serif;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+h1,
+h2 {
+  color: var(--text-h);
+  font-weight: 600;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: 14px;
+}
